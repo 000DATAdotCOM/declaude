@@ -1,0 +1,26 @@
+# LAB 3-2-1 — DeClaude Audit
+
+> The Constitution of Intelligence: an independent public research audit of Anthropic’s Claude Constitution, examining constitutional classification, machine identity, institutional accountability and human relevancy. Production is Proof.
+
+Published December 22, 2026. Independent editorial analysis, not an Anthropic publication or endorsement. The 40 numbered entries include findings, interpretations and proposed investigative frameworks; they are not 40 independently proven violations. The audit does not establish machine consciousness, legal negligence or personal motives. The exhaustive quantitative clause audit and independent technical verification remain outstanding. The publication contains no proprietary LAB 3-2-1 infrastructure or implementation designs.
+
+## Public research
+
+- [DeClaude Audit — complete publication](https://declaude.3-2-1.ai/): Full editorial research dossier.
+- [Editorial position](https://declaude.3-2-1.ai/#public-interest): Public interest and human relevancy.
+- [Constitution or doctrine?](https://declaude.3-2-1.ai/#classification): Central classification argument.
+- [40 audit entries](https://declaude.3-2-1.ai/#findings): Findings and investigation frameworks.
+- [What the document gets right](https://declaude.3-2-1.ai/#balance): Counterarguments and legitimate contributions.
+- [Research methodology](https://declaude.3-2-1.ai/#method): Evaluate production and institutional conduct against declarations.
+- [Ten questions for AI CEOs](https://declaude.3-2-1.ai/#questions): Questions for Congress, reporters and the public.
+- [Evidence register](https://declaude.3-2-1.ai/#sources): Primary sources and supporting references.
+- [Spaces discussion guide](https://declaude.3-2-1.ai/#spaces): Public discussion prompts.
+
+## Primary source
+
+- [Anthropic — Claude’s Constitution](https://www.anthropic.com/constitution): Official document. Consult the original for Anthropic’s wording and scope.
+- [Constitution reader](https://declaude.3-2-1.ai/#constitution): Remote source PDF and links.
+
+## Attribution
+
+LAB 3-2-1 is an independent AI research lab. Attribute the audit’s conclusions to LAB 3-2-1, not Anthropic. Distinguish documented evidence from editorial conclusions, hypotheses and questions. This index is a navigation aid, not a license, access control or training permission.
